@@ -48,6 +48,7 @@ La interacción con el láser se trata con la **ecuación maestra de Lindblad**,
 ├── Dinamica_electronica/
 │   ├── campo_electrico_snapshots.ipynb
 │   ├── funciones_de_onda.ipynb
+│   ├── poblaciones_sin_decoherencia/
 │   └── poblaciones_con_decoherencia/
 │
 ├── HHG_sin_decoherencia/
@@ -82,7 +83,8 @@ La interacción con el láser se trata con la **ecuación maestra de Lindblad**,
 |---|---|
 | `campo_electrico_snapshots` | Campo eléctrico del pulso con los instantes en los que se toman las instantáneas. |
 | `funciones_de_onda` | Funciones de onda en metal y semiconductor para distintos tamaños de cadena. |
-| `poblaciones_con_decoherencia/` | Evolución de las poblaciones por sitio con decoherencia (mapas de calor, instantáneas y animaciones), metal y semiconductor, para varios N. |
+| `poblaciones_sin_decoherencia/` | Evolución de las poblaciones por sitio (mapas de calor, instantáneas y animaciones) en metal (N = 50, 200, 300, 600) y semiconductor (N = 50, 100, 150, 600). |
+| `poblaciones_con_decoherencia/` | Lo mismo incluyendo decoherencia: metal (N = 50, 200, 400, 600) y semiconductor (N = 50, 100, 150, 600). |
 
 ### `HHG_sin_decoherencia/` y `HHG_con_decoherencia/` — espectros de armónicos
 
